@@ -12,12 +12,12 @@
         "name": "AniPM",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.anipm",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/apk/aniyomi-en.anipm-v16.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/apk/aniyomi-en.anipm-v16.11.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anipm.png"
         },
         "extensionLib": "16",
-        "versionCode": "12",
-        "versionName": "16.12",
+        "versionCode": "11",
+        "versionName": "16.11",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
