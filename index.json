@@ -1,1 +1,33 @@
-{"extensionList":{"extensions":[]}}
+{
+  "name": "Y\u016bz\u014dn\u014d",
+  "badgeLabel": "Y\u016b",
+  "signingKey": "cbec121aa82ebb02aaa73806992e0368a97d47b5451ed6524816d03084c45905",
+  "contact": {
+    "website": "https://yuzono.github.io",
+    "discord": "https://discord.gg/85MZhUX688"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "AniPM",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.anipm",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/apk/aniyomi-en.anipm-v16.11.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anipm.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "11",
+        "versionName": "16.11",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3404118931365067168",
+            "name": "AniPM",
+            "language": "en",
+            "homeUrl": "https://anipm.pk"
+          }
+        ]
+      }
+    ]
+  }
+}
