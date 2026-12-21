@@ -10,20 +10,314 @@
     "extensions": [
       {
         "name": "AniPM",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.anipm",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.anipm",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/apk/aniyomi-en.anipm-v16.11.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/icon/eu.kanade.tachiyomi.animeextension.en.anipm.png"
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/apk/aniyomi-all.anipm-v16.12.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Akariusedyeet/aniyomi-repo@repo/icon/eu.kanade.tachiyomi.animeextension.all.anipm.png"
         },
         "extensionLib": "16",
-        "versionCode": "11",
-        "versionName": "16.11",
+        "versionCode": "12",
+        "versionName": "16.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
+          {
+            "id": "4486285147860227929",
+            "name": "AniPM",
+            "language": "all",
+            "homeUrl": "https://anipm.pk"
+          },
           {
             "id": "3404118931365067168",
             "name": "AniPM",
             "language": "en",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "5462371099688326593",
+            "name": "AniPM",
+            "language": "fr",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "6424188495684807788",
+            "name": "AniPM",
+            "language": "zh",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1478040935124377660",
+            "name": "AniPM",
+            "language": "es",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1691310148869378607",
+            "name": "AniPM",
+            "language": "de",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "4565307729721448084",
+            "name": "AniPM",
+            "language": "pt",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7326540585913596644",
+            "name": "AniPM",
+            "language": "it",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1094450508474751554",
+            "name": "AniPM",
+            "language": "th",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7267735863335373469",
+            "name": "AniPM",
+            "language": "hi",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7755187671465492247",
+            "name": "AniPM",
+            "language": "ko",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "6708845382769057497",
+            "name": "AniPM",
+            "language": "ru",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3164561857449290351",
+            "name": "AniPM",
+            "language": "pl",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "8021968394011133611",
+            "name": "AniPM",
+            "language": "id",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "5803821250991335522",
+            "name": "AniPM",
+            "language": "tr",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1106868769609282246",
+            "name": "AniPM",
+            "language": "ar",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7951063715348058032",
+            "name": "AniPM",
+            "language": "hu",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7113379112565914279",
+            "name": "AniPM",
+            "language": "ta",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3074074851079913298",
+            "name": "AniPM",
+            "language": "te",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "4080812972954503175",
+            "name": "AniPM",
+            "language": "vi",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "5166289260360203113",
+            "name": "AniPM",
+            "language": "cs",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "4174971494213890141",
+            "name": "AniPM",
+            "language": "fi",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "2214017158551761473",
+            "name": "AniPM",
+            "language": "sv",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7867324825992023106",
+            "name": "AniPM",
+            "language": "no",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3481348149700792115",
+            "name": "AniPM",
+            "language": "nl",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "2100492688029833926",
+            "name": "AniPM",
+            "language": "da",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3422968877688873960",
+            "name": "AniPM",
+            "language": "ca",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "2177431855843475878",
+            "name": "AniPM",
+            "language": "fil",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "6833924788250313451",
+            "name": "AniPM",
+            "language": "el",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1403769669985081696",
+            "name": "AniPM",
+            "language": "uk",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7867799958607939735",
+            "name": "AniPM",
+            "language": "he",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "893900929707656310",
+            "name": "AniPM",
+            "language": "ro",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "321476193183410986",
+            "name": "AniPM",
+            "language": "ms",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7755555978096041325",
+            "name": "AniPM",
+            "language": "yue",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3680549839114602208",
+            "name": "AniPM",
+            "language": "jv",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3498394012599693202",
+            "name": "AniPM",
+            "language": "hr",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "8277099977423242438",
+            "name": "AniPM",
+            "language": "eu",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3753360161422736001",
+            "name": "AniPM",
+            "language": "gl",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "55182239859521682",
+            "name": "AniPM",
+            "language": "ku",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "8203168681703391967",
+            "name": "AniPM",
+            "language": "new",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "2459573731017299565",
+            "name": "AniPM",
+            "language": "sk",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "7143116453239428158",
+            "name": "AniPM",
+            "language": "af",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "2089903502468081979",
+            "name": "AniPM",
+            "language": "ak",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "2519225277415868591",
+            "name": "AniPM",
+            "language": "br",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1359386709347134379",
+            "name": "AniPM",
+            "language": "ch",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "3146848755986215514",
+            "name": "AniPM",
+            "language": "cmn",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "8045120446710958724",
+            "name": "AniPM",
+            "language": "cr",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "8538023739296753779",
+            "name": "AniPM",
+            "language": "ha",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "4730106174656034788",
+            "name": "AniPM",
+            "language": "ml",
+            "homeUrl": "https://anipm.pk"
+          },
+          {
+            "id": "1094009895730496530",
+            "name": "AniPM",
+            "language": "fa",
             "homeUrl": "https://anipm.pk"
           }
         ]
