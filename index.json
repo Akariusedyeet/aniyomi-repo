@@ -1,10 +1,9 @@
 {
-  "name": "Y\u016bz\u014dn\u014d",
-  "badgeLabel": "Y\u016b",
-  "signingKey": "cbec121aa82ebb02aaa73806992e0368a97d47b5451ed6524816d03084c45905",
+  "name": "Akariusedyeet",
+  "badgeLabel": "Ak",
+  "signingKey": "6c40aa9670a864e09eaac088f2b916ed996554e2200a257d3af65713ac7d3ec7",
   "contact": {
-    "website": "https://yuzono.github.io",
-    "discord": "https://discord.gg/85MZhUX688"
+    "website": "https://github.com/Akariusedyeet/anime-extensions"
   },
   "extensionList": {
     "extensions": [
